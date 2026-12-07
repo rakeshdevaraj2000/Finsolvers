@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Finsolvers – Precision accounting. Expert consultancy.</title>
+<meta name="description" content="Finsolvers handles bookkeeping, GST, TDS, income tax, audit and MIS reporting for growing Indian businesses.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EDF1EF;--surface:#FFFFFF;--ink:#102A36;--muted:#4C6470;--rule:#B9C8C6;--accent:#0F6B5C;--mark:#E3A62B;--on-accent:#FFFFFF;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1A20;--surface:#12262E;--ink:#E7EFEE;--muted:#9DB3B8;--rule:#2A444D;--accent:#4FC2A8;--mark:#E8B84A;--on-accent:#06201B;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0C1A20;--surface:#12262E;--ink:#E7EFEE;--muted:#9DB3B8;--rule:#2A444D;--accent:#4FC2A8;--mark:#E8B84A;--on-accent:#06201B;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.08;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font:800 24px "Bricolage Grotesque",sans-serif;text-decoration:none;letter-spacing:-.02em}
+.logo b{color:var(--accent)}
+.logo small{display:block;font:500 12px/1.3 "IBM Plex Sans",sans-serif;letter-spacing:0;color:var(--muted);margin-top:2px}
+nav{display:flex;gap:22px;font-size:15px}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding:48px 0 72px}
+h1{font-size:clamp(38px,5.6vw,66px);font-weight:800;letter-spacing:-.035em}
+.lede{color:var(--muted);max-width:46ch;margin:22px 0 30px;font-size:19px}
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);padding:14px 26px;border-radius:6px;font-weight:500;text-decoration:none;border:0;font:500 16px "IBM Plex Sans",sans-serif;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--rule);margin-left:10px}
+.ledger{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:8px 0 0;font:500 14px/1 "IBM Plex Sans",sans-serif;overflow-x:auto}
+.ledger .row{display:grid;grid-template-columns:1fr 84px 84px;padding:15px 20px;border-bottom:1px solid var(--rule);min-width:340px;font-variant-numeric:tabular-nums}
+.ledger .row span:nth-child(n+2){text-align:right}
+.ledger .head{color:var(--muted);font-size:13px}
+.ledger .total{border-bottom:0;border-top:3px double var(--ink);background:var(--bg);font-weight:700;font-size:15px}
+.ledger .total span:last-child{color:var(--accent)}
+.sub{padding:72px 0;border-top:1px solid var(--rule)}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:700;letter-spacing:-.025em;max-width:20ch}
+.svc{margin-top:36px;border-top:1.5px solid var(--ink)}
+.svc div{display:grid;grid-template-columns:260px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--rule)}
+.svc h3{font-size:21px;font-weight:700}
+.svc p{margin:0;color:var(--muted);max-width:60ch}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin:36px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;border-top:4px solid var(--mark);padding-top:14px}
+.steps li::before{content:"Step " counter(s);font-size:14px;color:var(--muted)}
+.steps h3{font-size:20px;margin:4px 0 8px}
+.steps p{margin:0;font-size:15px;color:var(--muted)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.contact p{color:var(--muted);max-width:42ch}
+label{display:block;font-size:14px;font-weight:500;margin:0 0 6px}
+input,textarea{width:100%;padding:12px 14px;margin-bottom:16px;background:var(--surface);color:var(--ink);border:1.5px solid var(--rule);border-radius:6px;font:inherit}
+textarea{min-height:110px;resize:vertical}
+footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media (max-width:820px){.hero,.contact{grid-template-columns:1fr;gap:32px}.svc div{grid-template-columns:1fr;gap:6px}.steps{grid-template-columns:1fr 1fr}nav{display:none}.btn.alt{margin:10px 0 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="logo" href="#top">Fin<b>solvers</b><small>Precision accounting. Expert consultancy.</small></a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#process">How we work</a><a href="#contact">Contact</a></nav></header>
+
+<main id="top">
+<section class="hero">
+<div>
+<h1>Books that close on time. Returns filed before the deadline.</h1>
+<p class="lede">Finsolvers runs the accounting, tax and audit work of growing businesses, so owners see clean numbers every month instead of chasing them at year end.</p>
+<a class="btn" href="#contact">Book a free consultation</a><a class="btn alt" href="#services">See services</a>
+</div>
+<div class="ledger" role="img" aria-label="Sample month-end ledger that balances to zero pending items">
+<div class="row head"><span>Month-end checklist</span><span>Dr</span><span>Cr</span></div>
+<div class="row"><span>Bank reconciled</span><span>1</span><span>1</span></div>
+<div class="row"><span>GST returns filed</span><span>2</span><span>2</span></div>
+<div class="row"><span>TDS deducted and paid</span><span>1</span><span>1</span></div>
+<div class="row"><span>MIS report sent</span><span>1</span><span>1</span></div>
+<div class="row total"><span>Pending items</span><span></span><span>0</span></div>
+</div>
+</section>
+
+<section class="sub" id="services">
+<h2>What we take off your desk</h2>
+<div class="svc">
+<div><h3>Accounting and bookkeeping</h3><p>Daily entries, bank and vendor reconciliation, and a closed set of books every month.</p></div>
+<div><h3>GST, TDS and income tax</h3><p>Registration, monthly and annual returns, notices, and tax planning for your business.</p></div>
+<div><h3>Audit and assurance</h3><p>Statutory, tax and internal audit support with clean working papers.</p></div>
+<div><h3>Transfer pricing and compliance</h3><p>Documentation and filings for businesses with related-party transactions.</p></div>
+<div><h3>MIS and dashboards</h3><p>Excel and Power BI reports on sales, stock, margins and cash, built around your questions.</p></div>
+</div>
+</section>
+
+<section class="sub" id="process">
+<h2>How we work with you</h2>
+<ol class="steps">
+<li><h3>Discuss</h3><p>We learn your business, your books and your deadlines.</p></li>
+<li><h3>Set up</h3><p>We clean up records and agree a monthly calendar.</p></li>
+<li><h3>Run</h3><p>We keep the books, file returns and flag issues early.</p></li>
+<li><h3>Report</h3><p>You get a monthly report you can act on.</p></li>
+</ol>
+</section>
+
+<section class="sub contact" id="contact">
+<div>
+<h2>Tell us what you need</h2>
+<p>Share a few lines about your business. We reply within one working day.</p>
+<p>Email: <a href="mailto:admin@finsolvers.in">admin@finsolvers.in</a><br>Phone: <a href="tel:+918111055068">+91 81110 55068</a><br>Tamil Nadu, India</p>
+</div>
+<form id="f">
+<label for="n">Your name</label><input id="n" required autocomplete="name">
+<label for="e">Email</label><input id="e" type="email" required autocomplete="email">
+<label for="m">How can we help?</label><textarea id="m" required></textarea>
+<button class="btn" type="submit">Send enquiry</button>
+<p id="ok" role="status" style="font-size:15px;color:var(--accent);margin-top:12px"></p>
+</form>
+</section>
+</main>
+
+<footer><span>© 2026 Finsolvers. Precision accounting. Expert consultancy.</span><span>finsolvers.in</span></footer>
+</div>
+<script>
+document.getElementById('f').addEventListener('submit',function(ev){
+ev.preventDefault();
+var s=encodeURIComponent('Enquiry from '+document.getElementById('n').value);
+var b=encodeURIComponent(document.getElementById('m').value+'\n\nFrom: '+document.getElementById('n').value+' ('+document.getElementById('e').value+')');
+document.getElementById('ok').textContent='Opening your email app to send the enquiry.';
+location.href='mailto:admin@finsolvers.in?subject='+s+'&body='+b;
+});
+</script>
+</body>
+</html>
